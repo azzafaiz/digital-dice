@@ -12,4 +12,5 @@ On pressing a switch, the circuit generates a random number from 1 to 6 and disp
 
 ## Project report
 
-The detailed project report will be added here.
+
+Full report: [Digital Dice - Micro Project Report](Digital-Dice-Report.pdf) (2nd semester, IDEA Lab, MACE). Team project with C. F. Leethiya, Crisna Maria Soby and Irene Anna Mathew.
